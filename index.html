@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <meta name="description" content="Personal portfolio and projects." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="logo">KS</span>
+        <span class="brand-text">Kreetan Bhatta</span>
+      </a>
+
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+
+        <button class="btn ghost" id="themeBtn" type="button" aria-label="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="badge">Java • React • Web</p>
+          <h1 class="title">Building simple, clean websites & apps.</h1>
+          <p class="subtitle">
+            I’m learning and building projects step-by-step. Here are some of my works and demos.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-num" id="projectCount">0</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">Learning Mode</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">Daily</div>
+              <div class="stat-label">Practice</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card hero-card">
+          <h3 class="card-title">Quick Links</h3>
+          <div class="quick-links">
+            <a class="chip" href="#projects">📁 Projects</a>
+            <a class="chip" href="#about">👤 About</a>
+            <a class="chip" href="#contact">✉️ Contact</a>
+          </div>
+
+          <hr class="sep" />
+
+          <h4 class="small-title">Featured</h4>
+          <div id="featured" class="featured"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Search and filter projects. Click to open links.</p>
+          </div>
+
+          <div class="tools">
+            <input id="searchInput" class="input" type="search" placeholder="Search projects..." />
+            <select id="tagSelect" class="select">
+              <option value="all">All tags</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section alt">
+      <div class="container about">
+        <div>
+          <h2 class="section-title">About</h2>
+          <p class="text">
+            Hi! I’m <b>Kabil</b>. I’m learning web development and building projects using
+            <b>HTML, CSS, JavaScript</b> (and also learning Java + React).
+          </p>
+          <p class="text">
+            I like clean UI, simple code, and improving step-by-step.
+          </p>
+
+          <div class="skills">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Java</span>
+            <span class="pill">React</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">What I’m Doing</h3>
+          <ul class="list">
+            <li>✅ Practicing daily coding</li>
+            <li>✅ Uploading projects to GitHub</li>
+            <li>✅ Preparing for interviews</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">This form opens your email app (no backend needed).</p>
+
+        <form id="contactForm" class="form card">
+          <div class="row">
+            <label class="label">
+              Name
+              <input class="input" id="name" required placeholder="Your name" />
+            </label>
+            <label class="label">
+              Email
+              <input class="input" id="email" type="email" required placeholder="you@email.com" />
+            </label>
+          </div>
+
+          <label class="label">
+            Message
+            <textarea class="textarea" id="message" required placeholder="Write your message..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send</button>
+            <button class="btn ghost" type="reset">Clear</button>
+            <span class="hint" id="formHint"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Kabil Subedi</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
